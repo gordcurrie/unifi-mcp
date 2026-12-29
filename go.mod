@@ -1,6 +1,6 @@
 module github.com/gordcurrie/unifi-mcp
 
-go 1.27.3
+go 1.27.5
 
 require github.com/modelcontextprotocol/go-sdk v1.8.0
 
